@@ -1,5 +1,7 @@
 # The Dinner Table Argument Line
 
+make.fun entry for [The Dinner Table Argument Line](https://make.fun/bounty/u-hamsyh-the-dinner-table-argument-line-7ea9b9b1).
+
 make.fun entry: one sharp, funny sentence arguing an unpopular food
 opinion (180 characters at most, at most 25 words).
 
